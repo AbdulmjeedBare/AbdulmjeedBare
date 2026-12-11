@@ -1,69 +1,82 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:2563EB&height=220&section=header&text=Abdulmjeed%20Bari&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=.NET%20Backend%20Developer%20%7C%20Software%20Engineering&descAlignY=60&descSize=17" alt="Abdulmjeed Bari — .NET Backend Developer" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,55:202B52,100:4338CA&height=195&text=Abdulmjeed%20Bari&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=BACKEND%20ENGINEER%20%20%2F%20%20.NET%20DEVELOPER&descSize=15&descAlignY=65" alt="Abdulmjeed Bari — .NET Backend Developer" />
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-B91C1C?style=for-the-badge)
+### Building the systems behind great software.
 
-*Building reliable APIs. Designing maintainable systems. Learning continuously.*
+**C# · ASP.NET Core · SQL Server · Clean Architecture**
 
-</div>
-
-## About me
-
-I'm a software engineering student focused on backend development with C# and .NET. I enjoy turning business requirements into well-structured APIs and database-driven applications, with an emphasis on maintainability, clear architecture and data integrity.
-
-- Currently working on **Clinora**, a dental clinic management system.
-- Interested in Clean Architecture, REST APIs, relational databases and software design.
-- Expanding my knowledge of automated testing, performance and deployment.
-- Open to backend development opportunities and collaboration.
-
-## Technology stack
-
-<div align="center">
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/Entity_Framework_Core-654FF0?style=flat-square)
-![SQL Server](https://img.shields.io/badge/SQL_Server-B91C1C?style=flat-square)
-![REST](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-334155?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![MediatR](https://img.shields.io/badge/MediatR-7C3AED?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-528000?style=flat-square&logo=swagger&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square)
+[![Portfolio](https://img.shields.io/badge/Explore%20my%20work-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdulmjeedBare?tab=repositories)
+[![Activity](https://img.shields.io/badge/GitHub%20activity-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdulmjeedBare)
 
 </div>
 
-## Featured projects
+## 01 / About me
 
-| Project | Overview | Engineering focus |
+I'm a software engineering student specializing in **.NET backend development**. I build database-driven applications and REST APIs with a focus on clear boundaries, reliable business logic and maintainable code.
+
+```csharp
+var developer = new
+{
+    Name = "Abdulmjeed Bari",
+    Focus = ".NET Backend Development",
+    Stack = new[] { "C#", "ASP.NET Core", "EF Core", "SQL Server" },
+    Principles = new[] { "Clean Architecture", "SOLID", "Maintainability" },
+    CurrentlyBuilding = "Clinora",
+    Learning = new[] { "Testing", "Performance", "Deployment" }
+};
+```
+
+## 02 / Technical toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| **Backend** | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-4338CA?style=flat-square) |
+| **Data** | ![EF Core](https://img.shields.io/badge/EF_Core-4338CA?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL_Server-B91C1C?style=flat-square) |
+| **API & Design** | ![REST](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-334155?style=flat-square) ![CQRS](https://img.shields.io/badge/CQRS-4338CA?style=flat-square) ![MediatR](https://img.shields.io/badge/MediatR-4338CA?style=flat-square) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-528000?style=flat-square&logo=swagger&logoColor=white) ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square) |
+
+## 03 / Selected work
+
+<table>
+<tr><td width="50%" valign="top">
+<h3><a href="https://github.com/Karmoshaar/clinora">Clinora</a></h3>
+<p><b>Dental clinic management system</b></p>
+<p>Collaborative project focused on clinical workflows, patient records and backend architecture.</p>
+<sub>Clean Architecture · EF Core · SQL Server</sub>
+</td><td width="50%" valign="top">
+<h3><a href="https://github.com/AbdulmjeedBare/DeliveryProject">DeliveryProject</a></h3>
+<p><b>Delivery & order management</b></p>
+<p>Business workflows for order processing, reporting and real-time notifications.</p>
+<sub>ASP.NET Core · SignalR · Background jobs</sub>
+</td></tr>
+<tr><td valign="top">
+<h3><a href="https://github.com/AbdulmjeedBare/JewelryStore">JewelryStore</a></h3>
+<p><b>E-commerce REST API</b></p>
+<p>Product catalogs, shopping carts, orders and role-based access.</p>
+<sub>ASP.NET Core · EF Core · JWT</sub>
+</td><td valign="top">
+<h3><a href="https://github.com/AbdulmjeedBare/To_Do_List">ToDo List API</a></h3>
+<p><b>Task management backend</b></p>
+<p>Authenticated task workflows with searching, filtering and pagination.</p>
+<sub>CQRS · MediatR · SQL Server</sub>
+</td></tr>
+</table>
+
+## 04 / Engineering mindset
+
+| **Design** | **Build** | **Improve** |
 | :--- | :--- | :--- |
-| [Clinora](https://github.com/Karmoshaar/clinora) | Dental clinic management system · collaborative project | Clean Architecture, EF Core, SQL Server |
-| [DeliveryProject](https://github.com/AbdulmjeedBare/DeliveryProject) | Delivery and order management system | Layered architecture, SignalR, background jobs |
-| [JewelryStore](https://github.com/AbdulmjeedBare/JewelryStore) | E-commerce REST API | Authentication, authorization, orders and carts |
-| [To_Do_List](https://github.com/AbdulmjeedBare/To_Do_List) | Task management REST API | CQRS, MediatR, JWT, pagination |
+| Clean Architecture | RESTful APIs | Automated testing |
+| SOLID principles | Business rules & validation | Performance |
+| Separation of concerns | Authentication & data integrity | Maintainability |
 
-## Engineering interests
-
-| Architecture | Backend engineering | Data & quality |
-| :--- | :--- | :--- |
-| Clean Architecture | RESTful API design | Relational data modeling |
-| SOLID principles | Authentication & authorization | EF Core & migrations |
-| Dependency injection | Business logic & validation | Automated testing |
-| Design patterns | Error handling | Performance & maintainability |
-
-## GitHub activity
+## 05 / GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AbdulmjeedBare&show_icons=true&hide_border=true&theme=transparent&title_color=6366F1&icon_color=6366F1" alt="GitHub statistics" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulmjeedBare&layout=compact&hide_border=true&theme=transparent&title_color=6366F1&langs_count=6" alt="Most used languages in public repositories" width="48%" />
-
-[View my repositories](https://github.com/AbdulmjeedBare?tab=repositories) · [View contribution activity](https://github.com/AbdulmjeedBare)
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=AbdulmjeedBare&show_icons=true&hide_border=true&theme=transparent&title_color=818CF8&icon_color=818CF8&text_color=888888" alt="GitHub statistics" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulmjeedBare&layout=compact&hide_border=true&theme=transparent&title_color=818CF8&text_color=888888&langs_count=6" alt="Public repository language distribution" />
 
 </div>
 
@@ -71,8 +84,10 @@ I'm a software engineering student focused on backend development with C# and .N
 
 <div align="center">
 
-**Always learning. Always improving.**
+**Open to backend development opportunities and collaboration.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:2563EB&height=100&section=footer" alt="" width="100%" />
+[Explore my repositories](https://github.com/AbdulmjeedBare?tab=repositories)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,55:202B52,100:4338CA&height=12&section=footer" alt="" />
 
 </div>
